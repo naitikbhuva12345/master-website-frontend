@@ -7,6 +7,7 @@ export default function PaymentPage() {
         <p className="mt-2">Click the button below to proceed to the secure payment page.</p>
         <button className="mt-4 bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">
           Pay with Stripe
+          <alert>Please pay buddy!!</alert>
         </button>
       </div>
     </div>
